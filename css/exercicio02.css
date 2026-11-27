@@ -1,0 +1,66 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.corpo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+table {
+    width: 88%;
+    border-collapse: collapse;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    padding: 12px;
+    color: #999;
+    font-size: 14px;
+    font-weight: normal;
+    border: 1px solid #ddd;
+}
+
+td {
+    padding: 15px 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+}
+
+.basico {
+    background: #80bce9;
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.padrao {
+    background: #4c86e8;
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+td a {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #80bce9;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn {
+    background: #4c86e8;
+}
+
+.btn2 {
+    background: #7270e9;
+}
